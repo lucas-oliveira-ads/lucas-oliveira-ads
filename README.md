@@ -1,16 +1,13 @@
-## Hi there 👋
+### Olá, eu sou o Lucas! 👋
 
-<!--
-**lucas-oliveira-ads/lucas-oliveira-ads** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** e Técnico em Informática para Internet.  
+📊 Focado em **Análise de Dados, SQL, Power BI e Inteligência Artificial**.
 
-Here are some ideas to get you started:
+#### 🛠️ Tecnologias e Ferramentas que estudo e utilizo:
+- **Banco de Dados:** SQL (Consultas, modelagem e análise)
+- **Análise & BI:** Power BI, Excel Avançado
+- **Programação & IA:** Lógica de programação, Python e aplicações com IA
+- **Versionamento:** Git e GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 📫 Onde me encontrar:
+www.linkedin.com/in/lucas-de-oliveira-reis
